@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="holder">
+        <h1>To-Do List</h1>
+        
+        <div class="input-container">
+            <input type="text" id="taskInput" placeholder="Enter task...">
+            <button id="addTaskBtn">Add Task</button>
+        </div>
+    <nav>
+        <ul>
+            <li class = "active"><a href="#" onclick="showSection('activeTasks')">Active</a></li>
+            <li><a href="#" onclick="showSection('completedTasks')">Completed</a></li>
+            <li><a href="#" onclick="showSection('removedTasks')">Removed</a></li>
+        </ul>
+    </nav>    
+        <div id="activeTasksSection" class="task-section" style="display: block;">
+            <h2>Active Tasks</h2>
+            <ul id="activeTasks"></ul>
+        </div>
+
+        <div id="completedTasksSection" class="task-section" style="display: none;">
+            <h2>Completed Tasks</h2>
+            <ul id="completedTasks"></ul>
+        </div>
+
+        <div id="removedTasksSection" class="task-section" style="display: none;">
+            <h2>Removed Tasks</h2>
+            <ul id="removedTasks"></ul>
+        </div>
+    </div>
+
+    <script src = "script.js"></script>
+
+</body>
+</html>

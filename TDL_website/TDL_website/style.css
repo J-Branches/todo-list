@@ -1,0 +1,211 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #c0c0c0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    flex-direction: column;
+    
+}
+h1 {
+    padding: 20px 0;
+}
+
+.holder {
+    margin-top: 5%;
+    margin-bottom: 5%;
+    background: white;
+    padding: 20px;
+    width: 50%;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(41, 14, 14, 0.103);
+    border-radius: 10px;
+    position: relative;
+    
+}
+
+nav {
+    background-color: #ffffff;
+    padding: 10px 0;
+    text-align: center; 
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    background-color: #ffffff;
+}
+
+nav ul li.active {
+    box-shadow: none;
+    font-weight: bold;
+}
+
+nav ul li a {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 16px;
+    display: block;
+}
+
+nav ul li a:hover {
+    
+    background-color: #d1d1d1;
+    border-radius: 5px;
+}
+
+.holder h1 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin: 0 20px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+li {
+    background: #f3f3f3;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column; 
+    align-items: stretch; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+.task-text {
+    align-self: flex-start; 
+    width: 100%; 
+    word-break: break-word; 
+    overflow-wrap: break-word;
+    white-space: normal;
+    display: block;
+    
+    margin-top: 10px;
+    padding-left: 15px; 
+}
+
+.button-container {
+    display: flex;
+    align-self: flex-end; 
+    gap: 10px; 
+    margin-top: 10px;
+}
+
+
+ul li button:first-child {
+    background-color: rgb(40, 177, 40);
+    color: white;
+}
+
+ul li button:first-child:hover {
+    background-color: rgb(1, 117, 1);
+}
+
+ul li button:nth-child(2) {
+    background-color: rgb(216, 212, 0);
+    color: white;
+}
+
+ul li button:nth-child(2):hover {
+    background-color: rgb(149, 151, 15);
+}
+
+ul li button:nth-child(3) {
+    background-color: rgb(77, 175, 182);
+    color: white;
+}
+
+ul li button:nth-child(3):hover {
+    background-color: rgb(59, 140, 160);
+}
+
+ul li button:nth-child(4) {
+    background-color: rgb(40, 177, 40);
+    color: white;
+}
+
+ul li button:nth-child(4):hover {
+    background-color: rgb(1, 117, 1);
+}
+
+ul li button:nth-child(5) {
+    background-color: rgb(230, 16, 16);
+    color: white;
+}
+
+ul li button:nth-child(5):hover{
+    background-color: rgb(141, 17, 17);
+}
+
+ul li button:last-child {
+    background-color: rgb(230, 16, 16);
+    color: white;
+}
+
+ul li button:last-child:hover{
+    background-color: rgb(141, 17, 17);
+}
+
+
+.task-section {
+    display: none;
+    margin-top: 20px;
+    margin: 0 20px;
+}
+
+
+#activeTasksSection {
+    display: block;
+}
+span {
+    font-size: 18px;
+    color: #000000;
+    margin: 10px 10px;
+    display: block;
+}
